@@ -7,8 +7,7 @@ The project focuses on creating an interactive calculator using HTML, CSS, and J
 ## 🚀 Live Demo
 
 [View Live Calculator]
-https://arpita-gudsariya.github.io/CODSOFT_TASK3_Calculator/
-
+https://arpita-gudsariya.github.io/Interactive-Calculator/
 ## 📌 Features
 
 * Basic arithmetic operations
